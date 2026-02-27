@@ -1,0 +1,8 @@
+คำสั่ง Train และ Evaluate โมเดล
+python -m pipeline.main_pipeline
+
+คำสั่ง Run Prototype
+streamlit run prototype_app.py
+
+Model: Linear Regression
+Evaluation Metric: R² Score
